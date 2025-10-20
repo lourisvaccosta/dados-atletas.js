@@ -1,4 +1,4 @@
-class Atleta {
+class Atleta { 
     /**
      * @param {string} nome 
      * @param {number} idade 
